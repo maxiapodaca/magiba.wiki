@@ -1,1 +1,1 @@
-Welcome to the magiba wiki!
+# Welcome to the magiba wiki!

@@ -1,16 +1,7 @@
 # Welcome to the magiba wiki!
 
 ## Integrantes:
-* Bárbara
-* Gina
-* Maximiliano
+* Bárbara barby.j.acosta@gmail.com
+* Gina 	anshery18@gmail.com
+* Maximiliano maximilianoapodaca@gmail.com
 
-## Secciones
-### Entregas:
-1. [Entrevistas + Cuestionario + SRS](www.dropbox.com)
-
-2. [Diagrama de clases + Pila de Producto](www.dropbox.com)
-
-3. [Planificación + Interfaz de Usuario](www.dropbox.com) 
-
-4. [Riesgos](www.dropbox.com)

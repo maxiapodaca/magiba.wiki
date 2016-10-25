@@ -1,2 +1,2 @@
 # Entrevistas, cuestionario y SRS
-[Entrega 1](https://www.dropbox.com/sh/uspgzr46pr7uru5/AACSgcCqFY4uU1pAti_jjVtba?dl=0)
+[Entrega 1 - Correcciones](https://www.dropbox.com/sh/vhl8ki2afwscpsp/AAAS6RT4S26TaJnD5TmqVKsQa?dl=0)

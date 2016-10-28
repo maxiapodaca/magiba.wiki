@@ -1,1 +1,0 @@
-[Documento PGP (.doc)](https://www.dropbox.com/s/6ulsyjqbzp9dugl/PGP.doc?dl=0)

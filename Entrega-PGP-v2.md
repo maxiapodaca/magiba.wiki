@@ -1,0 +1,1 @@
+[Documento PGP v2 (.doc)](https://www.dropbox.com/s/w6glbuo2x1kf229/PGP%20-%20G1%20-%20Correcciones%20.doc?dl=0)

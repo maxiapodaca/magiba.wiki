@@ -2,7 +2,7 @@
 ## * ¿En qué se trabajó ayer?
 ### Se instalaron las gemas necesarias y se realizaron las creaciones de los modelos, controladores y vistas de logros, usuarios y favores.
 ## * ¿Qué problemas hubo?
-### Problemas con la instalación de las gemas, métodos de modelos y su relación con las vistas entre otros problemas menores de sintaxis y debugging propios de la adaptación a un nuevo lenguaje.
+### Problemas con la instalación de las gemas, métodos de modelos y su relación con las vistas entre otros problemas menores de sintaxis y debugging propios de la adaptación a un nuevo lenguaje por parte del equipo de desarrollo.
 ## *¿En qué se trabajará hoy?
-### Unificación de los proyectos que se estaban desarrollando por separado en uno solo por medio de GitHub y Heroku realizando commit's, avance con el funcionamiento de las historias descriptas en PivotalTracker hasta alcanzar la funcionalidad básica de gran parte de ellas de forma individual, es decir, sobre los proyectos individuales.
+### Unificación de los proyectos que se estaban desarrollando por separado en uno solo por medio de GitHub y Heroku realizando commit's, avance con el funcionamiento de las historias descriptas en PivotalTracker hasta alcanzar la funcionalidad básica de gran parte de ellas de forma individual, es decir, sobre los proyectos sin unificar.
 

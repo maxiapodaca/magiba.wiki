@@ -9,4 +9,4 @@
 
 #Sprint 2
 ##9/11/2016 : Reunion de equipo para dividir historias de usuario entre los desarrolladores.  
-##10/11/2016 : Planificacion de los aspectos tecnicos del desarrollo de cada historia y modulos en comun a utilizar. 
+##10/11/2016 : Planificacion de los aspectos tecnicos del desarrollo de cada historia y modulos en comun a utilizar. Puesta en marcha del desarrollo de lo acordado en la segunda planificacion.

@@ -8,5 +8,6 @@
 ### Unificación de los proyectos que se estaban desarrollando por separado en uno solo por medio de GitHub y Heroku realizando commit's, avance con el funcionamiento de las historias descriptas en PivotalTracker hasta alcanzar la funcionalidad básica de gran parte de ellas de forma individual, es decir, sobre los proyectos sin unificar.
 
 #Sprint 2
-##9/11/2016 : Reunion de equipo para dividir historias de usuario entre los desarrolladores.  
-##10/11/2016 : Planificacion de los aspectos tecnicos del desarrollo de cada historia y modulos en comun a utilizar. Puesta en marcha del desarrollo de lo acordado en la segunda planificacion.
+##9/11/2016 : Reunión de equipo para dividir historias de usuario entre los desarrolladores.  
+##10/11/2016 : Planificación de los aspectos técnicos del desarrollo de cada historia y módulos en común a utilizar. Puesta en marcha del desarrollo de lo acordado en la segunda planificación.
+##15/11/2016 : Reunión de equipo para avanzar con el desarrollo.Problemas con la validación en el atributo "Localidad" del modulo Favores. Problemas con la relaciones entra las postulaciones y los usuarios.    

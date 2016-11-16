@@ -11,3 +11,4 @@
 ##9/11/2016 : Reunión de equipo para dividir historias de usuario entre los desarrolladores.  
 ##10/11/2016 : Planificación de los aspectos técnicos del desarrollo de cada historia y módulos en común a utilizar. Puesta en marcha del desarrollo de lo acordado en la segunda planificación.
 ##15/11/2016 : Reunión de equipo para avanzar con el desarrollo.Problemas con la validación en el atributo "Localidad" del modulo Favores. Problemas con la relaciones entra las postulaciones y los usuarios. Se planeo una nueva reunión el día 16/11/2016 para corregir errores.  
+##16/11/2016 : Correccion de errores y prueba de validacion de historias finalizadas hasta el momento.      

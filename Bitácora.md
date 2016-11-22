@@ -13,4 +13,5 @@
 ##15/11/2016 : Reunión de equipo para avanzar con el desarrollo.Problemas con la validación en el atributo "Localidad" del modulo Favores. Problemas con la relaciones entra las postulaciones y los usuarios. Se planeo una nueva reunión el día 16/11/2016 para corregir errores.  
 ##16/11/2016 : Corrección de errores y prueba de validación de historias finalizadas hasta el momento.    
 ##17/11/2016 : Reunion para realizar pruebas de validación a las historias finalizadas para corroborar que las mismas funcionen correctamente. Problemas con la interpretación de ciertos requisitos a historias .Terminación de historias faltantes. 
+##22/11/2016: Resolviendo conflictos en el merge de los commits de cada desarrollador, y la base de datos que se sube a heroku.
   

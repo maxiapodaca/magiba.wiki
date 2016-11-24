@@ -14,4 +14,5 @@
 ##16/11/2016 : Corrección de errores y prueba de validación de historias finalizadas hasta el momento.    
 ##17/11/2016 : Reunion para realizar pruebas de validación a las historias finalizadas para corroborar que las mismas funcionen correctamente. Problemas con la interpretación de ciertos requisitos a historias .Terminación de historias faltantes. 
 ##22/11/2016: Resolviendo conflictos en el merge de los commits de cada desarrollador, y la base de datos que se sube a heroku.
-  
+#Sprint 3
+##23/11/2016: Reunion del equipo para planificar el ultimo sprint. Se calificaron las historias restantes de la pila y se asignaron a los desarrolladores.

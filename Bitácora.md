@@ -16,3 +16,5 @@
 ##22/11/2016: Resolviendo conflictos en el merge de los commits de cada desarrollador, y la base de datos que se sube a heroku.
 #Sprint 3
 ##23/11/2016: Se realizo la demo del segundo sprint. Hubo problemas en validaciones. Reunion del equipo para planificar el ultimo sprint. Se calificaron las historias restantes de la pila y se asignaron a los desarrolladores.
+
+##25/11/2016: Se hablo sobre la asignacion de las historias y se reflejo en Pivotal. Reunion del equipo para empezar a desarrollar las historias. Reasignacion de las mismas para que todos los desarrolladores trabajes equitativamente. 

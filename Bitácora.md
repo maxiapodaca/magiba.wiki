@@ -15,10 +15,18 @@
 ##17/11/2016 : Reunion para realizar pruebas de validación a las historias finalizadas para corroborar que las mismas funcionen correctamente. Problemas con la interpretación de ciertos requisitos a historias .Terminación de historias faltantes. 
 ##22/11/2016: Resolviendo conflictos en el merge de los commits de cada desarrollador, y la base de datos que se sube a heroku.
 #Sprint 3
-##23/11/2016: Se realizo la demo del segundo sprint. Hubo problemas en validaciones. Reunión del equipo para planificar el ultimo sprint. Se calificaron las historias restantes de la pila y se asignaron a los desarrolladores.
+##23/11/2016:
+* Se realizó la demo del segundo sprint. Hubo problemas en validaciones.
+* Reunión del equipo para planificar el ultimo sprint. Se calificaron las historias restantes de la pila y se asignaron a los desarrolladores.
 
-##25/11/2016: Se hablo sobre la asignación de las historias y se reflejo en Pivotal. Reunión del equipo para empezar a desarrollar las historias. Quedan pendientes las reasignaciones de las mismas para que todos los desarrolladores trabajen equitativamente. Hoy se trabajo sobre las correcciones del segundo sprint y se empieza con las historias del nuevo sprint. Se programo una nueva reunión del equipo, mientras tanto se sigue trabajando individualmente.
+##25/11/2016:
+* Se habló sobre la asignación de las historias y se reflejo en Pivotal.
+* Reunión del equipo para empezar a desarrollar las historias.
+* Quedan pendientes las reasignaciones de las mismas para que todos los desarrolladores trabajen equitativamente.
+* Hoy se trabajó sobre las correcciones del segundo sprint y se empieza con las historias del nuevo sprint.
+* Se programó una nueva reunión del equipo, mientras tanto se sigue trabajando individualmente.
 
-## 30/11/2016: Reunión el equipo para seguir desarrollando. Se estuvo trabajando en validaciones y terminando la mayoría de las historias.
-##Un desarrollador se accidentó, por lo que su trabajo se vió un poco retrasado, en base a esto se reasignó una historia de usuario a otro desarrollador para que el proyecto no se vea afectado.
-##Hubo avances positivos y rápidos por parte de los desarrolladores. Hoy se seguirá programando.
+## 30/11/2016:
+* Reunión el equipo para seguir desarrollando. Se estuvo trabajando en validaciones y terminando la mayoría de las historias.
+* Un desarrollador se accidentó, por lo que su trabajo se vió un poco retrasado, en base a esto se reasignó una historia de usuario a otro desarrollador para que el proyecto no se vea afectado.
+* Hubo avances positivos y rápidos por parte de los desarrolladores. Hoy se seguirá programando.

@@ -19,4 +19,6 @@
 
 ##25/11/2016: Se hablo sobre la asignación de las historias y se reflejo en Pivotal. Reunión del equipo para empezar a desarrollar las historias. Quedan pendientes las reasignaciones de las mismas para que todos los desarrolladores trabajen equitativamente. Hoy se trabajo sobre las correcciones del segundo sprint y se empieza con las historias del nuevo sprint. Se programo una nueva reunión del equipo, mientras tanto se sigue trabajando individualmente.
 
-## 30/11/2016: Reunión el equipo para seguir desarrollando. Se estuvo trabajando en validaciones y terminando la mayoría de las historias. Un desarrollador se accidentó, por lo que su trabajo se vió un poco retrasado pero no afecta al proyecto en general. Hubo avances positivos y rápidos por parte de los desarrolladores. Hoy se seguirá programando.
+## 30/11/2016: Reunión el equipo para seguir desarrollando. Se estuvo trabajando en validaciones y terminando la mayoría de las historias.
+##Un desarrollador se accidentó, por lo que su trabajo se vió un poco retrasado, en base a esto se reasignó una historia de usuario a otro desarrollador para que el proyecto no se vea afectado.
+##Hubo avances positivos y rápidos por parte de los desarrolladores. Hoy se seguirá programando.
